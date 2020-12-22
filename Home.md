@@ -1,1 +1,8 @@
-Welcome to the rpi3-7-Touch-HassIO wiki!
+### **Welcome to the RPI3 7" TouchScreen HassIO wiki!**
+
+I have an RPI official 7" touch screen laying around with an RPI3 B+ installed in the back.
+I decided to make a touch screen based Home Assistant Supervised (dockers based) out of this hardware.
+It will allow me to centralize control of all the IKEA Trådfri devices, Volumio, WebOS-TV, etc. I have installed in my home.
+
+* Install Raspbian Buster Lite
+
