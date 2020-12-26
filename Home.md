@@ -18,6 +18,9 @@ It will allow me to centralize control of all the IKEA Trådfri devices, Volumio
 > sudo systemctl stop ModemManager && systemctl disable ModemManager<br>
   * Install Docker
 > sudo curl -fsSL get.docker.com | sh<br>
+  * Install Homeassistant
+> sudo curl -sL "https://raw.githubusercontent.com/Kanga-Who/home-assistant/master/supervised-installer.sh" | bash -s -- -m raspberrypi3<br>
+
 
 
 
