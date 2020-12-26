@@ -4,10 +4,21 @@ I have an RPI official 7" touch screen laying around with an RPI3 B+ installed i
 I decided to make a touch screen based Home Assistant Supervised (dockers based) out of this hardware.
 It will allow me to centralize control of all the IKEA Trådfri devices, Volumio, WebOS-TV, etc. I have installed in my home.
 
-* Install Raspbian Buster (2020-12-02-raspios-buster-armhf)
+* Install Raspbian Buster Lite (2020-12-02-raspios-buster-armhf-lite)
   * Rotate the screen (7" touch screen case requirement)
   * Configure SSH, keyboard layout, etc
   * Configure networking (wired/wireless)
+  * Update & Upgrade the OS
+> sudo apt update && sudo apt -y upgrade<br>
+  * Install PIXEL and enable Desktop Autologin
+> sudo apt install -y raspberrypi-ui-mods<br>
+  * Install required Packages:
+> apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
+
+
+
+
+
 
   see: https://desertbot.io/blog/raspberry-pi-touchscreen-kiosk-setup
 
