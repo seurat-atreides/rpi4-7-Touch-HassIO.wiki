@@ -14,6 +14,14 @@ It will allow me to centralize control of all the IKEA Trådfri devices, Volumio
 > sudo apt install -y raspberrypi-ui-mods<br>
   * Install required Packages:
 > apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
+  * Disable ModemManager
+> sudo systemctl stop ModemManager && systemctl disable ModemManager<br>
+  * Install Docker
+> sudo curl -fsSL get.docker.com | sh<br>
+
+
+
+
 
 
 
