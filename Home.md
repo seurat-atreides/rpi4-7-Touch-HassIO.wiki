@@ -10,8 +10,10 @@ It will allow me to centralize control of all the IKEA Trådfri devices, Volumio
   * Configure networking (wired/wireless)
   * Update & Upgrade the OS
 > sudo apt update && sudo apt -y upgrade<br>
-  * Install PIXEL and enable Desktop Autologin
-> sudo apt install -y raspberrypi-ui-mods<br>
+  * Install the minimal X11 required packages and enable CLI Autologin
+> apt install -y --no-install-recommends xserver-xorg-video-all \
+xserver-xorg-input-all xserver-xorg-core xinit x11-xserver-utils \
+chromium-browser unclutter<br>
   * Install required Packages:
 > apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
   * Disable ModemManager
