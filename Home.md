@@ -10,10 +10,19 @@ It will allow me to centralize control of all the IKEA Trådfri devices, Volumio
   * Configure networking (wired/wireless)
   * Update & Upgrade the OS
 > sudo apt update && sudo apt -y upgrade<br>
-  * Install the minimal X11 required packages and enable CLI Autologin
+  * Install the minimal X11 required packages:
 > apt install -y --no-install-recommends xserver-xorg-video-all \
-xserver-xorg-input-all xserver-xorg-core xinit x11-xserver-utils \
-chromium-browser unclutter<br>
+> xserver-xorg-input-all xserver-xorg-core xinit x11-xserver-utils \
+> chromium-browser unclutter<br>
+* Enable CLI Autologin:
+> systemctl set-default multi-user.target \
+> ln -fs /lib/systemd/system/getty@.service /etc/systemd/system/getty.target.wants/getty@tty1.service \
+> cat > /etc/systemd/system/getty@tty1.service.d/autologin.conf << EOF \
+> [Service] \
+> ExecStart= \
+> ExecStart=-/sbin/agetty --autologin $USER --noclear %I \$TERM \
+> EOF<br>
+
   * Install required Packages:
 > apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
   * Disable ModemManager
