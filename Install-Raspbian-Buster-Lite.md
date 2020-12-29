@@ -1,0 +1,1 @@
+This is the page explaining ow to go about installing Raspbian Buster Lite.
