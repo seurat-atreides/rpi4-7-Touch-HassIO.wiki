@@ -53,13 +53,3 @@ Select: 1->S5->B2
 
 
 
-
-
-
-
-
-
-  see: https://desertbot.io/blog/raspberry-pi-touchscreen-kiosk-setup
-
-
-
