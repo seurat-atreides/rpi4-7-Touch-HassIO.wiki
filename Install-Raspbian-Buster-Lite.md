@@ -12,4 +12,4 @@ After the image is flashed onto the SD-card, before booting, do the following:
   * Configure networking (wired/wireless):
 > 
   * Update & Upgrade the OS:
-> sudo apt update && sudo apt -y upgra
+> sudo apt update && sudo apt -y upgrade
