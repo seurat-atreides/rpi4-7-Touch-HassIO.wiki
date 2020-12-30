@@ -9,22 +9,18 @@ There are basically 2 approaches to doing this:
 * Install Raspbian Lite + X11 + Chromium
   * Set up Chromium Kiosk mode (xinit based)
 
-## Install Raspbian Buster Lite (2020-12-02-raspios-buster-armhf-lite)
-  * Rotate the screen (7" touch screen case requirement):
-  * Configure SSH, keyboard layout, etc:
-  * Configure networking (wired/wireless):
-  * Update & Upgrade the OS:
-> sudo apt update && sudo apt -y upgrade<br>
+## Installation process:
+Here is the official installation guide: [Installing Home Assistant Supervised on a Raspberry PI](https://community.home-assistant.io/t/installing-home-assistant-supervised-on-a-raspberry-pi-with-debian-10/247116)
 
-  * Install required Packages:
+### Install required SW packages:
 > apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
-  * Disable ModemManager
+### Stop and disable ModemManager
 > sudo systemctl stop ModemManager && systemctl disable ModemManager<br>
-  * Install Docker
+### Install Docker
 > sudo curl -fsSL get.docker.com | sh<br>
-  * Install Homeassistant
+### Install Home Assistant Supervised
 > sudo curl -sL "https://raw.githubusercontent.com/Kanga-Who/home-assistant/master/supervised-installer.sh" | bash -s -- -m raspberrypi3<br>
-  * Install Portainer: the easy way to manage Docker containers
+### Install Portainer (the easy way to manage Docker containers):
 > sudo docker run -d -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
 
 
