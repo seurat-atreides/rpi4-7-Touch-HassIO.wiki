@@ -13,7 +13,7 @@ There are basically 2 approaches to doing this:
 Here is the official installation guide: [Installing Home Assistant Supervised on a Raspberry PI](https://community.home-assistant.io/t/installing-home-assistant-supervised-on-a-raspberry-pi-with-debian-10/247116)
 
 ### Install required SW packages:
-> sudo apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager chromium-browser<br>
+> sudo apt install -y software-properties-common apparmor-utils apt-transport-https ca-certificates curl dbus jq network-manager<br>
 ### Stop and disable ModemManager
 > sudo systemctl stop ModemManager && systemctl disable ModemManager<br>
 ### Install Docker
