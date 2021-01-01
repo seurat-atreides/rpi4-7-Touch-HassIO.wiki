@@ -23,8 +23,8 @@ Here is the official installation guide: [Installing Home Assistant Supervised o
 ### Install Portainer (the easy way to manage Docker containers):
 > sudo docker run -d -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
 
-## Set up Chromium kiosk mode
-[RPI Kiosk](https://pimylifeup.com/raspberry-pi-kiosk/)
+## Setting up a minimal Chromium kiosk mode
+[Minimal RPI Kiosk](https://blog.r0b.io/post/minimal-rpi-kiosk/)
 
 
 
