@@ -13,7 +13,7 @@ I have decide to take the 2nd approach.
 Make sure your RPI is connected to the Internet via eth0 and that this interface has a static IP-address.
 
 ## Installation process:
-1. [Install Raspbian Bustzer Lite](https://github.com/seurat-atreides/rpi3-7-Touch-HassIO/wiki/Install-Raspbian-Buster-Lite)
+1. [Install Raspbian Buster Lite](https://github.com/seurat-atreides/rpi3-7-Touch-HassIO/wiki/Install-Raspbian-Buster-Lite)
 2. [Install X11 and related SW packages](https://github.com/seurat-atreides/rpi3-7-Touch-HassIO/wiki/Install-X11)
 3. Install Home Assistant supervised:
  * Login as user pi and switch to user root:<br>
