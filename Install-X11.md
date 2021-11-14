@@ -1,7 +1,7 @@
 ## Install the minimal X11 required packages:
 > apt install -y --no-install-recommends xserver-xorg-video-all \
 > xserver-xorg-input-all xserver-xorg-core xinit x11-xserver-utils \
-> chromium-browser unclutter<br>
+> xscreensaver chromium-browser unclutter<br>
 ## Enable CLI Autologin:
 > sudo raspi-config
 
