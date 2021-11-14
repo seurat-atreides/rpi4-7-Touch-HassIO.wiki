@@ -1,6 +1,6 @@
-# **Welcome to the RPI3 7" TouchScreen HassIO wiki!**
+# **Welcome to the RPI4 7" TouchScreen HassIO wiki!**
 
-I have an RPI official 7" touch screen laying around with an RPI3 B+ installed in the back.
+I have an RPI official 7" touch screen laying around with an RPI4 B (2G) installed in the back.
 I decided to make a touch screen based Home Assistant Supervised (dockers based) server with this hardware.
 It will allow me to centralize control of all the IKEA Trådfri devices, Volumio, WebOS-TV, etc. I have installed in my home.
 There are basically 2 approaches to doing this:
